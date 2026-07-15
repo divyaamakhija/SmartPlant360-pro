@@ -144,7 +144,7 @@ Rather than simply displaying data, SmartPlant 360 transforms operational inform
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SmartPlant360.git
+git clone https://github.com/divyaamakhija/SmartPlant360.git
 ```
 
 Go to project folder
