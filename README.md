@@ -84,22 +84,46 @@ Rather than simply displaying data, SmartPlant 360 transforms operational inform
 
 # 📸 Application Preview
 
-> Replace these with screenshots later.
 
 ```
-📷 Login Screen
+Login Screen
+<img width="1470" height="956" alt="login" src="https://github.com/user-attachments/assets/1217452e-eed8-4eef-b049-5c38965d31af" />
 
-📷 Dashboard
 
-📷 Production Monitoring
+Dashboard
+<img width="1470" height="956" alt="dashboard" src="https://github.com/user-attachments/assets/aef8e4bf-1f8f-49a5-8613-188d3634307d" />
 
-📷 Machine Health
 
-📷 AI Assistant
+Production Monitoring
+<img width="1470" height="956" alt="machine health" src="https://github.com/user-attachments/assets/8c6b333c-724a-4b82-815e-a6c134928a85" />
+<img width="1470" height="956" alt="production monitoring" src="https://github.com/user-attachments/assets/46834d17-cf1e-405e-b8f0-afa551b5eb53" />
 
-📷 Inventory Dashboard
 
-📷 Sustainability Dashboard
+Machine Health
+![Uploading machine health.png…]()
+
+
+AI Assistant
+<img width="1470" height="956" alt="ai assistant" src="https://github.com/user-attachments/assets/d074fd5c-1a21-41e9-bf2e-d7c945ba201c" />
+
+
+Inventory Dashboard
+<img width="1470" height="956" alt="inventory" src="https://github.com/user-attachments/assets/0e2ed00f-b4cd-4e3d-8432-2745215ad915" />
+
+
+Sustainability Dashboard
+<img width="1470" height="956" alt="sustainability" src="https://github.com/user-attachments/assets/600652b5-8354-4ea6-a9ef-b03b8e66fb2e" />
+
+Quality Control
+<img width="1470" height="956" alt="quality control" src="https://github.com/user-attachments/assets/f8689207-8fed-48c1-b806-a0ea38425ca6" />
+
+Energy Analytics
+<img width="1470" height="956" alt="energy analytics" src="https://github.com/user-attachments/assets/73ddac66-2367-4c20-8341-e3484d249832" />
+
+Digital Twin
+<img width="1470" height="956" alt="digital twin" src="https://github.com/user-attachments/assets/92fb7f67-b549-4e79-a747-b0fe60642098" />
+
+
 ```
 
 ---
